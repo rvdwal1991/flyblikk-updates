@@ -1,5 +1,5 @@
 # Flyblikk updates
 
-Kant-en-klare versies van Flyblikk, een vliegtuigradar voor thuis. Flyblikk haalt ze hier zelf op.
+Versies van Flyblikk, een vliegtuigradar voor thuis. Het apparaat haalt ze hier op.
 
 Elke versie is ondertekend. Flyblikk weigert bestanden zonder geldige handtekening.
