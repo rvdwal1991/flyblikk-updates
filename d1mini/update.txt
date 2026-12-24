@@ -1,10 +1,10 @@
-2d4f0805603422829cfef305e4e0b63284d2f10c81b18ed4228dc8af6d9d1aba70757f9e55c06c5da9e7c850341e9e906d8e376e41567ad0110d36911b205306
+7b2b1ea3c75c9843447c745bd3b26b793772d8afc025d7826b8b796bf2bb3ddc37c279f504e331f7ef92da8649ad2407f6fcad048b1b1c1f0266e1a2c5d8580b
 flyblikk-update 1
 board=d1mini
-version=v1_12_24_18.28.11
-size=1177776
-sha256=e6e52235ec46b013903b3c587977db7d3850e34f52b5870b219cf598faea8e4e
-file=flyblikk-d1mini-v1_12_24_18.28.11.bin
-nl=Bij een vliegtuig zie je nu hoe ver de vlucht is, waar je buiten moet kijken en wanneer het langskomt. Met landenvlaggetjes.
-en=For each aircraft you now see how far the flight is, where to look outside and when it passes you. With country flags.
-nb=For hvert fly ser du nå hvor langt det er kommet, hvor du skal se ute og når det passerer. Med landsflagg.
+version=v1_12_24_18.36.37
+size=1178240
+sha256=b48c00c1673bd4fd10b467d22ecc8dab8b67b0d72ebba5a87535495b428b23cc
+file=flyblikk-d1mini-v1_12_24_18.36.37.bin
+nl=Flyblikk zoekt nu elk uur naar een nieuwe versie en meldt dat boven de radar.
+en=Flyblikk now looks for a new version every hour and tells you above the radar.
+nb=Flyblikk ser nå etter en ny versjon hver time og sier fra over radaren.
