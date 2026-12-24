@@ -1,10 +1,10 @@
-c8c2dbc1af5a8867c8211a426a1b477c13f28a67cbcad70de6cb51ee8dac73da3f61769991c7b5887f7860274b156d1a86f9e2835df702cd16e3b19d0cc5670f
+3272b94662379b968f01d7cfb813c9437fa706b7bcea86eedbe6a3d7cfb95cdc3f9adb6ecbfe3ce0ddaf655dfcf6657c272dd441e6a8ac08f8e07d2c1089d90d
 flyblikk-update 1
 board=d1mini
-version=v1_12_24_14.06.17
-size=1175360
-sha256=8364bdc6debbb5fbedc3fe1df7ff9b69260dcf7c934687572618135ad5ffe3d7
-file=flyblikk-d1mini-v1_12_24_14.06.17.bin
-nl=De teksten op de webpagina en in de help zijn korter en duidelijker.
-en=The texts on the web page and in the help are shorter and clearer.
-nb=Tekstene er kortere og tydeligere, og hjelpesidene er skrevet om.
+version=v1_12_24_18.16.40
+size=1175568
+sha256=c229b74cf738e023e1fc48068c421004c2d4ebc88cc80cc92eaeeee6422058da
+file=flyblikk-d1mini-v1_12_24_18.16.40.bin
+nl=Tik op Flyblikk linksboven om terug te gaan naar de radar.
+en=Tap Flyblikk at the top left to go back to the radar.
+nb=Trykk på Flyblikk øverst til venstre for å gå tilbake til radaren.
