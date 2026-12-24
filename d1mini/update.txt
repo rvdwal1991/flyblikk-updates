@@ -1,10 +1,10 @@
-7b2b1ea3c75c9843447c745bd3b26b793772d8afc025d7826b8b796bf2bb3ddc37c279f504e331f7ef92da8649ad2407f6fcad048b1b1c1f0266e1a2c5d8580b
+2bd7a3d69f418049c5ff2dd17cda0a20a6319dc414ff052c11ea4a936592263457f41b1fca8c69c1295ace65817b5b48970c0bce4734e1b7c36ce20d662fbd0a
 flyblikk-update 1
 board=d1mini
-version=v1_12_24_18.36.37
-size=1178240
-sha256=b48c00c1673bd4fd10b467d22ecc8dab8b67b0d72ebba5a87535495b428b23cc
-file=flyblikk-d1mini-v1_12_24_18.36.37.bin
-nl=Flyblikk zoekt nu elk uur naar een nieuwe versie en meldt dat boven de radar.
-en=Flyblikk now looks for a new version every hour and tells you above the radar.
-nb=Flyblikk ser nå etter en ny versjon hver time og sier fra over radaren.
+version=v1_12_24_19.47.29
+size=1183232
+sha256=2fec193044d37f86b89dedd7fe81b65263f0e150245d0065e36d3d63b15bdea0
+file=flyblikk-d1mini-v1_12_24_19.47.29.bin
+nl=Het blauwe lampje op Flyblikk laat nu zien wat er gebeurt, zoals een nieuw vliegtuig in de buurt.
+en=The blue light on Flyblikk now shows what is happening, such as a new aircraft nearby.
+nb=Det blå lyset på Flyblikk viser nå hva som skjer, for eksempel et nytt fly i nærheten.
