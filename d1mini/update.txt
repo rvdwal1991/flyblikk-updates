@@ -1,10 +1,10 @@
-3272b94662379b968f01d7cfb813c9437fa706b7bcea86eedbe6a3d7cfb95cdc3f9adb6ecbfe3ce0ddaf655dfcf6657c272dd441e6a8ac08f8e07d2c1089d90d
+2d4f0805603422829cfef305e4e0b63284d2f10c81b18ed4228dc8af6d9d1aba70757f9e55c06c5da9e7c850341e9e906d8e376e41567ad0110d36911b205306
 flyblikk-update 1
 board=d1mini
-version=v1_12_24_18.16.40
-size=1175568
-sha256=c229b74cf738e023e1fc48068c421004c2d4ebc88cc80cc92eaeeee6422058da
-file=flyblikk-d1mini-v1_12_24_18.16.40.bin
-nl=Tik op Flyblikk linksboven om terug te gaan naar de radar.
-en=Tap Flyblikk at the top left to go back to the radar.
-nb=Trykk på Flyblikk øverst til venstre for å gå tilbake til radaren.
+version=v1_12_24_18.28.11
+size=1177776
+sha256=e6e52235ec46b013903b3c587977db7d3850e34f52b5870b219cf598faea8e4e
+file=flyblikk-d1mini-v1_12_24_18.28.11.bin
+nl=Bij een vliegtuig zie je nu hoe ver de vlucht is, waar je buiten moet kijken en wanneer het langskomt. Met landenvlaggetjes.
+en=For each aircraft you now see how far the flight is, where to look outside and when it passes you. With country flags.
+nb=For hvert fly ser du nå hvor langt det er kommet, hvor du skal se ute og når det passerer. Med landsflagg.
