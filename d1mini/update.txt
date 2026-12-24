@@ -1,10 +1,10 @@
-1129237937e44c82c29476f8d0e041c878f42690bbc61b7c86c501ac1adaba8581be8f4631e4c6e23c4d362303c63e03fb4cc248769442efb1dc52f7dfae9f06
+e23ee4d8e4f8044dd2649149889fed9946c45739c8559ac1506a0bb6c645359d253af9d2e35981ae24a38ab6f39224b08d0383485be1037a7b69684222e05d0c
 flyblikk-update 1
 board=d1mini
-version=v1_12_24_11.52.39
-size=1197856
-sha256=11fabef972bf9fa5d48a8f96120e2af22b790ad0d94bf5836ee7a9777dc9e119
-file=flyblikk-d1mini-v1_12_24_11.52.39.bin
-nl=Een nieuwe Flyblikk begint met Schiphol en de tekst onderaan staat in het midden.
-en=A new Flyblikk starts with Schiphol airport and the text at the bottom is centred.
-nb=En ny Flyblikk starter med flyplassen Schiphol, og teksten nederst er midtstilt.
+version=v1_12_24_12.07.00
+size=1239824
+sha256=0c31d6b9f6c7000f72fa4ca94de03c0a75a61cc3476e8de3af2e44e438ff7bea
+file=flyblikk-d1mini-v1_12_24_12.07.00.bin
+nl=Dit is een testversie om het installeren uit te proberen. Verder is er niets veranderd.
+en=This is a test version to try out installing. Nothing else has changed.
+nb=Dette er en testversjon for installasjonen. Ellers er ingenting endret.
