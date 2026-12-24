@@ -1,10 +1,10 @@
-e23ee4d8e4f8044dd2649149889fed9946c45739c8559ac1506a0bb6c645359d253af9d2e35981ae24a38ab6f39224b08d0383485be1037a7b69684222e05d0c
+6b98e3e19bd6e9cd9734fd3ba73ed07be8c201ec9bfead41c19c2cdf1a1dd77cbcfa0a35d1550cc4731c4260503f3d90812f02fc1000765385e805add72d2b03
 flyblikk-update 1
 board=d1mini
-version=v1_12_24_12.07.00
-size=1239824
-sha256=0c31d6b9f6c7000f72fa4ca94de03c0a75a61cc3476e8de3af2e44e438ff7bea
-file=flyblikk-d1mini-v1_12_24_12.07.00.bin
-nl=Dit is een testversie om het installeren uit te proberen. Verder is er niets veranderd.
-en=This is a test version to try out installing. Nothing else has changed.
-nb=Dette er en testversjon for installasjonen. Ellers er ingenting endret.
+version=v1_12_24_12.31.15
+size=1233280
+sha256=501904170b0d7d57efcc80fac9f8af9a64353f82150acd61928aeea75a7b4580
+file=flyblikk-d1mini-v1_12_24_12.31.15.bin
+nl=Flyblikk is opgeruimd en kleiner geworden. Oude meldingen bij het zoekgebied verdwijnen nu zoals het hoort.
+en=Flyblikk has been tidied up and is smaller. Old messages near the search area now disappear as they should.
+nb=Flyblikk er ryddet opp og tar mindre plass. Gamle meldinger ved kartet forsvinner som de skal.
