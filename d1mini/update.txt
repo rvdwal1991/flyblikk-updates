@@ -1,10 +1,10 @@
-6b98e3e19bd6e9cd9734fd3ba73ed07be8c201ec9bfead41c19c2cdf1a1dd77cbcfa0a35d1550cc4731c4260503f3d90812f02fc1000765385e805add72d2b03
+173901b98dc5cfe6cb8fbbe551a8c37e64f094c03d009ed341cb2a14bcb23cf16b67b11ed52f64565f98158397abf3057fe700e7571bd7d39433dba6606be104
 flyblikk-update 1
 board=d1mini
-version=v1_12_24_12.31.15
-size=1233280
-sha256=501904170b0d7d57efcc80fac9f8af9a64353f82150acd61928aeea75a7b4580
-file=flyblikk-d1mini-v1_12_24_12.31.15.bin
-nl=Flyblikk is opgeruimd en kleiner geworden. Oude meldingen bij het zoekgebied verdwijnen nu zoals het hoort.
-en=Flyblikk has been tidied up and is smaller. Old messages near the search area now disappear as they should.
-nb=Flyblikk er ryddet opp og tar mindre plass. Gamle meldinger ved kartet forsvinner som de skal.
+version=v1_12_24_13.17.50
+size=1234000
+sha256=98bc2167b9db1f3fae9fe47df4d871c51d356bbcf5a549cbc9719a6045f414a5
+file=flyblikk-d1mini-v1_12_24_13.17.50.bin
+nl=De webpagina laat nu duidelijk zien wanneer Flyblikk nog laadt of geen internet heeft.
+en=The web page now clearly shows when Flyblikk is still loading or has no internet.
+nb=Nettsiden viser tydelig om Flyblikk laster eller mangler internett.
