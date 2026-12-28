@@ -1,10 +1,10 @@
-99ffc7d733cff08f95a1f16d815bc90b4070bf8d7070d432b8e20d68a6b3bcd26f536aa67d757e08ba860662829e198a8d19968988e349b69edf1bf1401f0206
+d3b179e8de7924568209d46a392c04da5cb917de88826e29b8eff3adf03fbe7ae1998f64e1494a8755aeea6b16da99bf62c33279e5f7fb609117f50b5044b500
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_10.54.42
-size=1972880
-sha256=2f6eb32494dd878a003161156361e56e815cf2d85c0d7ae9b17a7d8e6217ebb9
-file=flyblikk-s3-5inch-v1_12_28_10.54.42.bin
-nl=Het scherm gaat standaard uit van 00:00 tot 05:00. Bij Instellingen kies je nu ook een tijdzone. De straal gaat tot 175 km.
-en=The display is normally off from 00:00 to 05:00. You can now also choose a time zone under Settings. The radius goes up to 175 km.
-nb=Skjermen er vanligvis av fra 00:00 til 05:00. Under Innstillinger kan du nå også velge tidssone. Radius går opp til 175 km.
+version=v1_12_28_11.07.31
+size=1975104
+sha256=2bfaaa5f825bf8ec55ec173661ad93e6155623519a197847f8425b4a8e7c0fa0
+file=flyblikk-s3-5inch-v1_12_28_11.07.31.bin
+nl=Bij een vliegtuig zie je nu ook sinds welk jaar dat type in dienst is.
+en=For each aircraft you can now also see the year its type entered service.
+nb=For hvert fly ser du nå også hvilket år flytypen kom i tjeneste.

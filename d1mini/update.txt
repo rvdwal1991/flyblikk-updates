@@ -1,10 +1,10 @@
-f3da3dec9672098578749598b58396dae5f74e5925cc8f0a4c91cbaab8924bafb78d0798037b97291b38ef6944d9ecae79c9119d53494b573d25bbcf83d26006
+be9d4b6d2412c7cebc5ed87c1eaba43e7d66bc8c4c3cbc2dff2016121ed2d3a2179622bbe3c448abb56876b9c8fd731352579a791bbee97ffd5dedc9e4c11c06
 flyblikk-update 1
 board=d1mini
-version=v1_12_28_10.54.42
-size=1192016
-sha256=56f362d5afe3aa6834c76229d96443eea0a51a5b804fdfb2d07205452913a041
-file=flyblikk-d1mini-v1_12_28_10.54.42.bin
-nl=Het blauwe lampje gaat standaard uit van 00:00 tot 05:00. Bij Instellingen kies je nu ook een tijdzone. De straal gaat tot 175 km.
-en=The blue light is normally off from 00:00 to 05:00. You can now also choose a time zone under Settings. The radius goes up to 175 km.
-nb=Det blå lyset er vanligvis av fra 00:00 til 05:00. Under Innstillinger kan du nå også velge tidssone. Radius går opp til 175 km.
+version=v1_12_28_11.07.31
+size=1193920
+sha256=269f6182fa0974f574b9113c3c141b3ad25670699747c987da67029efc465740
+file=flyblikk-d1mini-v1_12_28_11.07.31.bin
+nl=Bij een vliegtuig zie je nu ook sinds welk jaar dat type in dienst is.
+en=For each aircraft you can now also see the year its type entered service.
+nb=For hvert fly ser du nå også hvilket år flytypen kom i tjeneste.
