@@ -1,10 +1,10 @@
-1e3e5c1389d6c8bac8f3fce5e17fac75c67a291e6364ce412e2bdda6e5c30f2efda87ae5c1f2b82e768717f96885bd19714b1253911055609029ff7288e1020c
+5b20df8d848c69f50d4fccf5a019597b3b90282482b7aa7fe0c181ee113e60e5ad572b7141c611fc152b416e4f8370f4e53e851e7b877f858347f9009f07d506
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_14.50.22
-size=3613888
-sha256=0aeb4d32de3e74fabe35ecf0e7eefbcdca81e25d6325342b81e8eb5deb37ff94
-file=flyblikk-s3-5inch-v1_12_28_14.50.22.bin
-nl=Valt je wifi even weg, dan verbindt Flyblikk rustig opnieuw zonder te herstarten.
-en=If your Wi-Fi drops out for a moment, Flyblikk reconnects without restarting.
-nb=Hvis Wi-Fi faller ut et øyeblikk, kobler Flyblikk til igjen uten å starte på nytt.
+version=v1_12_28_15.30.20
+size=3614672
+sha256=7ea7f8912dac32ec2f5b276f1bc14dda766589195209113914f0ac98b12276f9
+file=flyblikk-s3-5inch-v1_12_28_15.30.20.bin
+nl=Druk kort op het knopje BOOT om het scherm uit of aan te zetten.
+en=Press the BOOT button briefly to switch the display off or on.
+nb=Trykk kort på knappen BOOT for å slå skjermen av eller på.
