@@ -1,10 +1,10 @@
-a210044a4619fe495e0512a8184be6cdb74d558e08a1ef203f61f4b83a9fc77d56d41fff0a0c57afdbba2117f363f269f9d1f3b6b3614a2fc942831eb79c670e
+b5851fbec53baa35a7abd41838d8856696e44e9fcf376a09c91b144c6dc14e78badc3bb994dfedf5a571f481548d1bdcd278047e8171f600bcd23dab96c8570e
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_13.12.59
-size=3707552
-sha256=d78eecf75835325af6760f5b1441dece91506ac118829ddc59251809b6080b76
-file=flyblikk-s3-5inch-v1_12_28_13.12.59.bin
-nl=Tik op een vliegveld op de radar voor de naam, de afstand en meer.
-en=Tap an airfield on the radar for its name, range and more.
-nb=Trykk på en flyplass på radaren for navn, avstand og mer.
+version=v1_12_28_13.54.33
+size=3710144
+sha256=68e5c37d9a757355bdae7e91b9e4948dc164d8ff4492ab756634f0f1403bf251
+file=flyblikk-s3-5inch-v1_12_28_13.54.33.bin
+nl=Flyblikk reageert sneller en kiest de sterkste wifi. Bij Instellingen zie je het wifi-bereik.
+en=Flyblikk responds faster and picks the strongest Wi-Fi. Settings shows the Wi-Fi signal.
+nb=Flyblikk svarer raskere og velger det sterkeste Wi-Fi-signalet. Under Innstillinger ser du signalet.

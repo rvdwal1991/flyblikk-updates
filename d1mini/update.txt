@@ -1,10 +1,10 @@
-ae605bd58248bb4d241df6cf006fbd8bff74469e8cbbcbaa372955377517623580435785d6b9e73e3eff9247fe824f40ef12d2bb8fc27605d16437a07ed2050b
+453f816d4c61a56651f7a545dc970eb41b2dfe0655c30ed28a915d2ba8e480712c096768bed1f59823d73772678e3ade2ef5f1f02990e1b08d8add007869aa02
 flyblikk-update 1
 board=d1mini
-version=v1_12_28_13.12.59
-size=1195600
-sha256=f6a80f612eea96edbd9b244b12722cc8797fbb4a78469f4f70e406744324ecf5
-file=flyblikk-d1mini-v1_12_28_13.12.59.bin
-nl=Tik op een vliegveld op de webpagina voor de naam, de afstand en meer.
-en=Tap an airfield on the web page for its name, range and more.
-nb=Trykk på en flyplass på nettsiden for navn, avstand og mer.
+version=v1_12_28_13.54.33
+size=1197088
+sha256=be6e2fd5459547a05f0237ece08b0e41bf7efc4bd9f1508cd51ab6f9f2f6ae8c
+file=flyblikk-d1mini-v1_12_28_13.54.33.bin
+nl=Flyblikk reageert sneller en kiest de sterkste wifi. Bij Instellingen zie je het wifi-bereik.
+en=Flyblikk responds faster and picks the strongest Wi-Fi. Settings shows the Wi-Fi signal.
+nb=Flyblikk svarer raskere og velger det sterkeste Wi-Fi-signalet. Under Innstillinger ser du signalet.
