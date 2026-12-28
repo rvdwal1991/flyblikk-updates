@@ -1,10 +1,10 @@
-5b20df8d848c69f50d4fccf5a019597b3b90282482b7aa7fe0c181ee113e60e5ad572b7141c611fc152b416e4f8370f4e53e851e7b877f858347f9009f07d506
+95127fccca9c7d110e54ded8d39fb6d8e242245ac1452bd5fc48b85ef86cbfde37fd2b7378851efad117cc5bc506cf5accd79db013fd9bd3a427a04120e97e0a
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_15.30.20
-size=3614672
-sha256=7ea7f8912dac32ec2f5b276f1bc14dda766589195209113914f0ac98b12276f9
-file=flyblikk-s3-5inch-v1_12_28_15.30.20.bin
-nl=Druk kort op het knopje BOOT om het scherm uit of aan te zetten.
-en=Press the BOOT button briefly to switch the display off or on.
-nb=Trykk kort på knappen BOOT for å slå skjermen av eller på.
+version=v1_12_28_15.46.14
+size=3615744
+sha256=75f49094493d4980902c8e91cd1294068d2231b7a7d7dea7efe66406d95156cf
+file=flyblikk-s3-5inch-v1_12_28_15.46.14.bin
+nl=Meer foto's zijn te zien op het scherm, en de radar toont meer vliegvelden.
+en=The display shows more photos, and the radar shows more airfields.
+nb=Skjermen viser flere bilder, og radaren viser flere flyplasser.
