@@ -1,10 +1,10 @@
-95127fccca9c7d110e54ded8d39fb6d8e242245ac1452bd5fc48b85ef86cbfde37fd2b7378851efad117cc5bc506cf5accd79db013fd9bd3a427a04120e97e0a
+0008369fa8bdbd732f6b7aafe691c391e34fbfc5c7425757655d46aea3269d33ef872ca74ebee8d52d34d821d933cf42f654e0790e0f0e4483ce522a2925b409
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_15.46.14
-size=3615744
-sha256=75f49094493d4980902c8e91cd1294068d2231b7a7d7dea7efe66406d95156cf
-file=flyblikk-s3-5inch-v1_12_28_15.46.14.bin
-nl=Meer foto's zijn te zien op het scherm, en de radar toont meer vliegvelden.
-en=The display shows more photos, and the radar shows more airfields.
-nb=Skjermen viser flere bilder, og radaren viser flere flyplasser.
+version=v1_12_28_15.51.52
+size=3615776
+sha256=3e105256e03bf3d0eb3b37c20d4e6dff72ff0f81067ae0cb266be521357228f0
+file=flyblikk-s3-5inch-v1_12_28_15.51.52.bin
+nl=Tik op de naam van een vliegveld om het te openen, ook aan de rand van de radar.
+en=Tap the name of an airfield to open it, also at the edge of the radar.
+nb=Trykk på navnet på en flyplass for å åpne den, også ved kanten av radaren.
