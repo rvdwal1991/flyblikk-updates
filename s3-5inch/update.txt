@@ -1,10 +1,10 @@
-269fed4d744189497398aeb002522944d02b80735bae73477b0450eddec4ffa901fa37684336d6e426a6d20e6d363958f64af55ae142a4d504aa798f6a34cc03
+70a628078e459dd3bd52c528336be5003cbb57fc995e46db5bf9cd1648ce4271b1916df3a8fa25be76476ffc1baf2ef9bd73ad9677ce605f3c92073c71e5f405
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_12.12.05
-size=1975744
-sha256=79acd84db3876ba2b7e26c402f5dcfeec29541bebec1013911984b80244e1a04
-file=flyblikk-s3-5inch-v1_12_28_12.12.05.bin
-nl=Onderaan de webpagina zie je nu ook welk apparaat je hebt. Is het scherm 's nachts uit, dan haalt Flyblikk geen vluchten op.
-en=The bottom of the web page now also shows which device you have. While the display is off at night, Flyblikk does not collect flights.
-nb=Nederst på nettsiden ser du nå også hvilken enhet du har. Når skjermen er av om natten, henter ikke Flyblikk flydata.
+version=v1_12_28_12.47.21
+size=1976496
+sha256=146b401a6137430c0589f04ded098d870000700ce45188519c1f2acd8213d384
+file=flyblikk-s3-5inch-v1_12_28_12.47.21.bin
+nl=Bij het instellen legt stap 2 op het scherm nu uit dat je verdergaat op je computer.
+en=During setup, step 2 on the display now explains that you continue on your computer.
+nb=Under oppsettet forklarer trinn 2 på skjermen nå at du går videre på datamaskinen.

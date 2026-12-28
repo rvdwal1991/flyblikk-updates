@@ -1,10 +1,10 @@
-6268bd946be7f0503a80daa19ad79e39dcf2c8fb13afc9237d09c516f69e711ca985668898b5b1600dd4e02acfa8c422944fec3debbb88fb95649528e425e605
+81e916995b415259de5f3487b7bbfd76b5c99e7eb4b46bcf9f1764c2454acb3af33d6d06956d49459b881036708e39ff450a4f60f9cd8cf4670f137f9f8ab007
 flyblikk-update 1
 board=d1mini
-version=v1_12_28_12.12.05
-size=1194720
-sha256=e6c362335f3b8a517b4b23a3a667da7ebb90531fc9502cb459d3664447dfbcd3
-file=flyblikk-d1mini-v1_12_28_12.12.05.bin
-nl=Onderaan de webpagina zie je nu ook welk apparaat je hebt.
-en=The bottom of the web page now also shows which device you have.
-nb=Nederst på nettsiden ser du nå også hvilken enhet du har.
+version=v1_12_28_12.47.21
+size=1194528
+sha256=f234206679cd66ca309cb6a40661682ee839e3be63811ed88a961635bb5acb10
+file=flyblikk-d1mini-v1_12_28_12.47.21.bin
+nl=Kleine verbeteringen in de help.
+en=Small improvements to the help.
+nb=Små forbedringer i hjelpen.
