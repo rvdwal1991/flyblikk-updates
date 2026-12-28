@@ -1,10 +1,10 @@
-162f63b444a49527937a822f2be391a03d703366a3b36701ecaaaa02d3cfe1ff7acc37ef06500fb0d689802ea96f84c5bb5ec4495c82ba3add2b917dad931801
+0a38dab1f9a7aec8ce5c6f7d26ce5bad90e09aac2d056737771fc86ab438d90a7011c3bddf2fd920ffc73a815dd005d5bb059f86d6d694d6c1cbc0699ab62900
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_14.29.49
-size=4461072
-sha256=c788802bd0a8aca49ed27d8f0e7c94685253589c565405526bedc8ea344206db
-file=flyblikk-s3-5inch-v1_12_28_14.29.49.bin
-nl=Het scherm blijft voortaan rustig tijdens een update.
-en=From now on the display stays steady during an update.
-nb=Fra nå av er skjermen rolig under en oppdatering.
+version=v1_12_28_14.40.44
+size=3613696
+sha256=d27d0ef17948addaf06f5a3416db93036718f3ad17e4e170b5e84fb8fae19b79
+file=flyblikk-s3-5inch-v1_12_28_14.40.44.bin
+nl=Updates zijn kleiner. Laden een foto of het weer niet, dan probeert Flyblikk het na vijf seconden opnieuw.
+en=Updates are smaller. If a photo or the weather does not load, Flyblikk tries again after five seconds.
+nb=Oppdateringer er mindre. Lastes ikke et bilde eller været, prøver Flyblikk igjen etter fem sekunder.
