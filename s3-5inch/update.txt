@@ -1,10 +1,10 @@
-0a38dab1f9a7aec8ce5c6f7d26ce5bad90e09aac2d056737771fc86ab438d90a7011c3bddf2fd920ffc73a815dd005d5bb059f86d6d694d6c1cbc0699ab62900
+1e3e5c1389d6c8bac8f3fce5e17fac75c67a291e6364ce412e2bdda6e5c30f2efda87ae5c1f2b82e768717f96885bd19714b1253911055609029ff7288e1020c
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_14.40.44
-size=3613696
-sha256=d27d0ef17948addaf06f5a3416db93036718f3ad17e4e170b5e84fb8fae19b79
-file=flyblikk-s3-5inch-v1_12_28_14.40.44.bin
-nl=Updates zijn kleiner. Laden een foto of het weer niet, dan probeert Flyblikk het na vijf seconden opnieuw.
-en=Updates are smaller. If a photo or the weather does not load, Flyblikk tries again after five seconds.
-nb=Oppdateringer er mindre. Lastes ikke et bilde eller været, prøver Flyblikk igjen etter fem sekunder.
+version=v1_12_28_14.50.22
+size=3613888
+sha256=0aeb4d32de3e74fabe35ecf0e7eefbcdca81e25d6325342b81e8eb5deb37ff94
+file=flyblikk-s3-5inch-v1_12_28_14.50.22.bin
+nl=Valt je wifi even weg, dan verbindt Flyblikk rustig opnieuw zonder te herstarten.
+en=If your Wi-Fi drops out for a moment, Flyblikk reconnects without restarting.
+nb=Hvis Wi-Fi faller ut et øyeblikk, kobler Flyblikk til igjen uten å starte på nytt.
