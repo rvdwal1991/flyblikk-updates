@@ -1,10 +1,10 @@
-a0dea92ae443eccec992427d7372f8337bc9b0a1d3e84360ff30d06294a820f9cf3a0672c66b8b68161f8bfbbf2b9cc7b49477b89d596a3cc22891c4b7d04804
+29b307883f6a5cebde356042721505180cb7bd80bd1a9f47fa5a247ab295e0413e84934812561bedaab3160f420138d45802bc806072cbf263539221f5863901
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_20.35.29
-size=3614992
-sha256=40d60f4a6bfa0021fd66890c7f034a60162ec4fe43f0b6dcc990ab9553af5078
-file=flyblikk-s3-5inch-v1_12_28_20.35.29.bin
-nl=Vluchten, weer en foto’s blijven laden, ook als Flyblikk lang aanstaat.
-en=Flights, weather and photos keep loading, even when Flyblikk has been on for a long time.
-nb=Fly, vær og bilder lastes fortsatt inn, også når Flyblikk har stått på lenge.
+version=v1_12_28_20.57.30
+size=3616592
+sha256=944b06eaf48bfe2cdc3116e64be0b7e21f9f30e52eb53208ef8a1c7fb32c04f5
+file=flyblikk-s3-5inch-v1_12_28_20.57.30.bin
+nl=Na een hapering bij OpenSky haalt Flyblikk de vluchten binnen enkele seconden opnieuw op.
+en=After a hiccup at OpenSky, Flyblikk fetches the flights again within seconds.
+nb=Etter en feil hos OpenSky henter Flyblikk flyene på nytt i løpet av sekunder.
