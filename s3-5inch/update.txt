@@ -1,10 +1,10 @@
-0008369fa8bdbd732f6b7aafe691c391e34fbfc5c7425757655d46aea3269d33ef872ca74ebee8d52d34d821d933cf42f654e0790e0f0e4483ce522a2925b409
+a0dea92ae443eccec992427d7372f8337bc9b0a1d3e84360ff30d06294a820f9cf3a0672c66b8b68161f8bfbbf2b9cc7b49477b89d596a3cc22891c4b7d04804
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_15.51.52
-size=3615776
-sha256=3e105256e03bf3d0eb3b37c20d4e6dff72ff0f81067ae0cb266be521357228f0
-file=flyblikk-s3-5inch-v1_12_28_15.51.52.bin
-nl=Tik op de naam van een vliegveld om het te openen, ook aan de rand van de radar.
-en=Tap the name of an airfield to open it, also at the edge of the radar.
-nb=Trykk på navnet på en flyplass for å åpne den, også ved kanten av radaren.
+version=v1_12_28_20.35.29
+size=3614992
+sha256=40d60f4a6bfa0021fd66890c7f034a60162ec4fe43f0b6dcc990ab9553af5078
+file=flyblikk-s3-5inch-v1_12_28_20.35.29.bin
+nl=Vluchten, weer en foto’s blijven laden, ook als Flyblikk lang aanstaat.
+en=Flights, weather and photos keep loading, even when Flyblikk has been on for a long time.
+nb=Fly, vær og bilder lastes fortsatt inn, også når Flyblikk har stått på lenge.
