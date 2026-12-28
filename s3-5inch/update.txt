@@ -1,10 +1,10 @@
-b5851fbec53baa35a7abd41838d8856696e44e9fcf376a09c91b144c6dc14e78badc3bb994dfedf5a571f481548d1bdcd278047e8171f600bcd23dab96c8570e
+1d2095f1819f143a74fd0cc9313c7b1a70a4bbe83bee589f63d0bf50f4e12bcf7efc58b87f331df18f8e8a590a8a1cd282a5076fe539a834a73093a9b840cb01
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_13.54.33
-size=3710144
-sha256=68e5c37d9a757355bdae7e91b9e4948dc164d8ff4492ab756634f0f1403bf251
-file=flyblikk-s3-5inch-v1_12_28_13.54.33.bin
-nl=Flyblikk reageert sneller en kiest de sterkste wifi. Bij Instellingen zie je het wifi-bereik.
-en=Flyblikk responds faster and picks the strongest Wi-Fi. Settings shows the Wi-Fi signal.
-nb=Flyblikk svarer raskere og velger det sterkeste Wi-Fi-signalet. Under Innstillinger ser du signalet.
+version=v1_12_28_14.14.11
+size=4460064
+sha256=94f1fe16cdc689e3d49fdf458d92e3cb9d9260e06469b00986824d6c5dce0915
+file=flyblikk-s3-5inch-v1_12_28_14.14.11.bin
+nl=Tik op een vliegveld voor de banen, het weer, een foto en een korte beschrijving.
+en=Tap an airfield for its runways, weather, a photo and a short description.
+nb=Trykk på en flyplass for rullebaner, vær, et bilde og en kort beskrivelse.
