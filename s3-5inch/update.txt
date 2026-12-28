@@ -1,10 +1,10 @@
-8759e991997e4454a9008242e4460b0cdd2f2d57eea822d035717e1fe3922201092d92906ab3e34961a69bec9f5a86cdbaea9a73f6bf4ae8194fea1874fbdb0b
+fa37f91c6b95ab1e0c7054fadd45ede065409e39a8eb9f3b1fea989d6c42e0cd90bbcf6455730616ec1b6cdbb8fd820ebc62bed4c0baad62b4f7bcb02d25c80c
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_12.56.43
-size=1977744
-sha256=5379684fb54d551c930ac7b17b836ade1bd365721023e9fb9d66b09a03d26b17
-file=flyblikk-s3-5inch-v1_12_28_12.56.43.bin
-nl=Tijdens het instellen kun je op het scherm nu altijd opnieuw beginnen met de knop Start over.
-en=During setup you can now always begin again with the Start over button on the display.
-nb=Under oppsettet kan du nå alltid begynne på nytt med knappen Start over på skjermen.
+version=v1_12_28_13.05.34
+size=3180400
+sha256=a44884bf7aff155c5d6f0426214e75e46831315af6a2d27839e7569251fd7af1
+file=flyblikk-s3-5inch-v1_12_28_13.05.34.bin
+nl=Onder de radar op het scherm zie je nu de kust, grote meren en landsgrenzen.
+en=The radar on the display now shows the coast, large lakes and national borders.
+nb=Radaren på skjermen viser nå kysten, store innsjøer og landegrenser.
