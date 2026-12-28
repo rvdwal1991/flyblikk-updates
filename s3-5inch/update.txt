@@ -1,0 +1,10 @@
+c6c5ae2c687270b756cb03adb297a2c782c17bb3ba2dc68984de601b3b23f09b00d39964263cf5468d40d1afff47b76d4d8ef4a88655a23c2e938177a8b2a007
+flyblikk-update 1
+board=s3-5inch
+version=v1_12_28_09.24.52
+size=1584448
+sha256=f5583cab1c2f8e6d8f7ecc14ca27481a1f9e188cb31dac2c42df41e5a847b0c5
+file=flyblikk-s3-5inch-v1_12_28_09.24.52.bin
+nl=Het beeld is rustig en stil, en de kleuren kloppen.
+en=The picture is steady, the hum is gone and the colours are right.
+nb=Bildet er rolig og stille, og fargene stemmer.
