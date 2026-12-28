@@ -1,10 +1,10 @@
-d3b179e8de7924568209d46a392c04da5cb917de88826e29b8eff3adf03fbe7ae1998f64e1494a8755aeea6b16da99bf62c33279e5f7fb609117f50b5044b500
+95b572640111cb2523bd481d22b08995112d9d25e1da373ab7c4c78b6d8839fa82b4c4026bc2990471f574fef822b635260c6441191d9dd7c8207c22fa7f460f
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_11.07.31
-size=1975104
-sha256=2bfaaa5f825bf8ec55ec173661ad93e6155623519a197847f8425b4a8e7c0fa0
-file=flyblikk-s3-5inch-v1_12_28_11.07.31.bin
-nl=Bij een vliegtuig zie je nu ook sinds welk jaar dat type in dienst is.
-en=For each aircraft you can now also see the year its type entered service.
-nb=For hvert fly ser du nå også hvilket år flytypen kom i tjeneste.
+version=v1_12_28_12.08.09
+size=1975632
+sha256=61d38b511487aabe945eb634fdef8cebb4a1d0e9ce87e4aaf5f316577b9ae4d2
+file=flyblikk-s3-5inch-v1_12_28_12.08.09.bin
+nl=Als het scherm 's nachts uit is, haalt Flyblikk geen vluchten meer op. Gaat het scherm aan, dan werkt de radar meteen weer.
+en=While the display is off at night, Flyblikk no longer collects flights. When the display comes on, the radar works again at once.
+nb=Når skjermen er av om natten, henter ikke Flyblikk flydata. Radaren virker igjen med en gang skjermen slås på.
