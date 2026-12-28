@@ -1,10 +1,10 @@
-70a628078e459dd3bd52c528336be5003cbb57fc995e46db5bf9cd1648ce4271b1916df3a8fa25be76476ffc1baf2ef9bd73ad9677ce605f3c92073c71e5f405
+8759e991997e4454a9008242e4460b0cdd2f2d57eea822d035717e1fe3922201092d92906ab3e34961a69bec9f5a86cdbaea9a73f6bf4ae8194fea1874fbdb0b
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_12.47.21
-size=1976496
-sha256=146b401a6137430c0589f04ded098d870000700ce45188519c1f2acd8213d384
-file=flyblikk-s3-5inch-v1_12_28_12.47.21.bin
-nl=Bij het instellen legt stap 2 op het scherm nu uit dat je verdergaat op je computer.
-en=During setup, step 2 on the display now explains that you continue on your computer.
-nb=Under oppsettet forklarer trinn 2 på skjermen nå at du går videre på datamaskinen.
+version=v1_12_28_12.56.43
+size=1977744
+sha256=5379684fb54d551c930ac7b17b836ade1bd365721023e9fb9d66b09a03d26b17
+file=flyblikk-s3-5inch-v1_12_28_12.56.43.bin
+nl=Tijdens het instellen kun je op het scherm nu altijd opnieuw beginnen met de knop Start over.
+en=During setup you can now always begin again with the Start over button on the display.
+nb=Under oppsettet kan du nå alltid begynne på nytt med knappen Start over på skjermen.

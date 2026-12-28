@@ -1,10 +1,10 @@
-81e916995b415259de5f3487b7bbfd76b5c99e7eb4b46bcf9f1764c2454acb3af33d6d06956d49459b881036708e39ff450a4f60f9cd8cf4670f137f9f8ab007
+b82ef18b7a61837ee5c3b350b192b8290b27a00cc2015c35cad3e64614bb5c0ed8871f696c5170485089540686780f724ec1a5428803a9bafec867dd0089eb07
 flyblikk-update 1
 board=d1mini
-version=v1_12_28_12.47.21
-size=1194528
-sha256=f234206679cd66ca309cb6a40661682ee839e3be63811ed88a961635bb5acb10
-file=flyblikk-d1mini-v1_12_28_12.47.21.bin
+version=v1_12_28_12.56.43
+size=1194672
+sha256=9c0c20f8c7d259068b112f8bf8fdeb14cea97e89154e0fb3238cd4d82e8762b9
+file=flyblikk-d1mini-v1_12_28_12.56.43.bin
 nl=Kleine verbeteringen in de help.
 en=Small improvements to the help.
 nb=Små forbedringer i hjelpen.
