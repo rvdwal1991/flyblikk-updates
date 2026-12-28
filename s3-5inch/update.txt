@@ -1,10 +1,10 @@
-a992994af12b2d2f5d46b8e288ffd86d73d1443b37e1b338f0e78553007ffbe25d2c8f4358e0f10c391434e74c4f651385f7cea65949b8833b8bb35111edf403
+3fddd10dbcce6ed6109e8ec0da83b7ec46350e77eacdb10ba76d2d17c3163d37e95a54aa70febea630176175d6550af93ca04f3fb4060fa3e390746a313acd07
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_09.53.45
-size=1743120
-sha256=792f264cef9c2277470f14efe097628bedf8ac5a00b0833d49c5e9c83f489ac1
-file=flyblikk-s3-5inch-v1_12_28_09.53.45.bin
-nl=Het beeld op het scherm staat nu stil. Plus en min op de radar zijn van plek gewisseld.
-en=The picture on the display is now steady. Plus and minus on the radar have changed places.
-nb=Bildet på skjermen står nå stille. Pluss og minus på radaren har byttet plass.
+version=v1_12_28_10.22.08
+size=1956080
+sha256=f5f7cfcbe5f02afd240c4cc0960f0469b3e42de0e6ef717c957c96b8a8910e97
+file=flyblikk-s3-5inch-v1_12_28_10.22.08.bin
+nl=Tik op de roepnaam voor een foto en meer informatie. Met landvlaggen bij de route en de vliegvelden. Plus zoomt nu in en min zoomt uit.
+en=Tap the callsign for a photo and more information. With country flags for the route and airfields. Plus now zooms in and minus zooms out.
+nb=Trykk på kallesignalet for bilde og mer informasjon. Med flagg ved ruten og flyplassene. Pluss zoomer nå inn og minus zoomer ut.
