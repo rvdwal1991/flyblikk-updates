@@ -1,10 +1,10 @@
-1d2095f1819f143a74fd0cc9313c7b1a70a4bbe83bee589f63d0bf50f4e12bcf7efc58b87f331df18f8e8a590a8a1cd282a5076fe539a834a73093a9b840cb01
+162f63b444a49527937a822f2be391a03d703366a3b36701ecaaaa02d3cfe1ff7acc37ef06500fb0d689802ea96f84c5bb5ec4495c82ba3add2b917dad931801
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_14.14.11
-size=4460064
-sha256=94f1fe16cdc689e3d49fdf458d92e3cb9d9260e06469b00986824d6c5dce0915
-file=flyblikk-s3-5inch-v1_12_28_14.14.11.bin
-nl=Tik op een vliegveld voor de banen, het weer, een foto en een korte beschrijving.
-en=Tap an airfield for its runways, weather, a photo and a short description.
-nb=Trykk på en flyplass for rullebaner, vær, et bilde og en kort beskrivelse.
+version=v1_12_28_14.29.49
+size=4461072
+sha256=c788802bd0a8aca49ed27d8f0e7c94685253589c565405526bedc8ea344206db
+file=flyblikk-s3-5inch-v1_12_28_14.29.49.bin
+nl=Het scherm blijft voortaan rustig tijdens een update.
+en=From now on the display stays steady during an update.
+nb=Fra nå av er skjermen rolig under en oppdatering.
