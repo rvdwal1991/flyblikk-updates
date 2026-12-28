@@ -1,10 +1,10 @@
-0d5423baca27106277319fda33f99d7e434810a39d96023a76bcf444a3960a9ff4bd253a34a449ff8d6f939d815cb4b9479685a2b6473cd7522350a4c4251d09
+f3da3dec9672098578749598b58396dae5f74e5925cc8f0a4c91cbaab8924bafb78d0798037b97291b38ef6944d9ecae79c9119d53494b573d25bbcf83d26006
 flyblikk-update 1
 board=d1mini
-version=v1_12_28_10.22.08
-size=1184288
-sha256=0af5d8794c7d87b36cfed6d27ba8fe750dc75b8325d01595f7d7f6c13c8a3da0
-file=flyblikk-d1mini-v1_12_28_10.22.08.bin
-nl=Het spoor achter een vliegtuig heeft nu dezelfde kleur als het vliegtuig, bijvoorbeeld roze voor medische vluchten.
-en=The trail behind an aircraft now has the same colour as the aircraft, such as pink for medical flights.
-nb=Sporet bak et fly har nå samme farge som flyet, for eksempel rosa for medisinske flygninger.
+version=v1_12_28_10.54.42
+size=1192016
+sha256=56f362d5afe3aa6834c76229d96443eea0a51a5b804fdfb2d07205452913a041
+file=flyblikk-d1mini-v1_12_28_10.54.42.bin
+nl=Het blauwe lampje gaat standaard uit van 00:00 tot 05:00. Bij Instellingen kies je nu ook een tijdzone. De straal gaat tot 175 km.
+en=The blue light is normally off from 00:00 to 05:00. You can now also choose a time zone under Settings. The radius goes up to 175 km.
+nb=Det blå lyset er vanligvis av fra 00:00 til 05:00. Under Innstillinger kan du nå også velge tidssone. Radius går opp til 175 km.
