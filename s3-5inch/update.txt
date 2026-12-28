@@ -1,10 +1,10 @@
-c6c5ae2c687270b756cb03adb297a2c782c17bb3ba2dc68984de601b3b23f09b00d39964263cf5468d40d1afff47b76d4d8ef4a88655a23c2e938177a8b2a007
+a992994af12b2d2f5d46b8e288ffd86d73d1443b37e1b338f0e78553007ffbe25d2c8f4358e0f10c391434e74c4f651385f7cea65949b8833b8bb35111edf403
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_09.24.52
-size=1584448
-sha256=f5583cab1c2f8e6d8f7ecc14ca27481a1f9e188cb31dac2c42df41e5a847b0c5
-file=flyblikk-s3-5inch-v1_12_28_09.24.52.bin
-nl=Het beeld is rustig en stil, en de kleuren kloppen.
-en=The picture is steady, the hum is gone and the colours are right.
-nb=Bildet er rolig og stille, og fargene stemmer.
+version=v1_12_28_09.53.45
+size=1743120
+sha256=792f264cef9c2277470f14efe097628bedf8ac5a00b0833d49c5e9c83f489ac1
+file=flyblikk-s3-5inch-v1_12_28_09.53.45.bin
+nl=Het beeld op het scherm staat nu stil. Plus en min op de radar zijn van plek gewisseld.
+en=The picture on the display is now steady. Plus and minus on the radar have changed places.
+nb=Bildet på skjermen står nå stille. Pluss og minus på radaren har byttet plass.
