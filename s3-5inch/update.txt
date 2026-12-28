@@ -1,10 +1,10 @@
-fa37f91c6b95ab1e0c7054fadd45ede065409e39a8eb9f3b1fea989d6c42e0cd90bbcf6455730616ec1b6cdbb8fd820ebc62bed4c0baad62b4f7bcb02d25c80c
+a210044a4619fe495e0512a8184be6cdb74d558e08a1ef203f61f4b83a9fc77d56d41fff0a0c57afdbba2117f363f269f9d1f3b6b3614a2fc942831eb79c670e
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_13.05.34
-size=3180400
-sha256=a44884bf7aff155c5d6f0426214e75e46831315af6a2d27839e7569251fd7af1
-file=flyblikk-s3-5inch-v1_12_28_13.05.34.bin
-nl=Onder de radar op het scherm zie je nu de kust, grote meren en landsgrenzen.
-en=The radar on the display now shows the coast, large lakes and national borders.
-nb=Radaren på skjermen viser nå kysten, store innsjøer og landegrenser.
+version=v1_12_28_13.12.59
+size=3707552
+sha256=d78eecf75835325af6760f5b1441dece91506ac118829ddc59251809b6080b76
+file=flyblikk-s3-5inch-v1_12_28_13.12.59.bin
+nl=Tik op een vliegveld op de radar voor de naam, de afstand en meer.
+en=Tap an airfield on the radar for its name, range and more.
+nb=Trykk på en flyplass på radaren for navn, avstand og mer.

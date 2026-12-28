@@ -1,10 +1,10 @@
-af6a8cc7e51523b1aa9bad6eb93367f261849b5215bb2391ebac27a5c256ed5957db2722044874eb71eea32bc07ee788b458388e9fde06a523512f8514e52a01
+ae605bd58248bb4d241df6cf006fbd8bff74469e8cbbcbaa372955377517623580435785d6b9e73e3eff9247fe824f40ef12d2bb8fc27605d16437a07ed2050b
 flyblikk-update 1
 board=d1mini
-version=v1_12_28_13.05.34
-size=1194880
-sha256=0e1dc278c5e18763f6331a490a02f3a38f9224ff0eeaa0fbfbc0814565a335ed
-file=flyblikk-d1mini-v1_12_28_13.05.34.bin
-nl=Kleine verbeteringen in de help.
-en=Small improvements to the help.
-nb=Små forbedringer i hjelpen.
+version=v1_12_28_13.12.59
+size=1195600
+sha256=f6a80f612eea96edbd9b244b12722cc8797fbb4a78469f4f70e406744324ecf5
+file=flyblikk-d1mini-v1_12_28_13.12.59.bin
+nl=Tik op een vliegveld op de webpagina voor de naam, de afstand en meer.
+en=Tap an airfield on the web page for its name, range and more.
+nb=Trykk på en flyplass på nettsiden for navn, avstand og mer.
