@@ -1,10 +1,10 @@
-7f588358be80e82dd2efcaa5e0eaf36cad937992ce36a86bac5ccaabe4676cea41498e591ecd28cdff4f0f03367b1ba220deba665152d9f85f306cf07b31640c
+6c05937efc093043eae61470d6b65b97f8c50fa766629c8a86e57f34d9ee3f306739cdad27cdb65e13ca748edc18de7af98abc14df6b9f19d0f0408e9165e70f
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_13.40.21
-size=3654496
-sha256=df2b5366f98aef1d6561b96dda715cfce1f988e1b6b85da3abc05b26e2fd3c42
-file=flyblikk-s3-5inch-v1_12_29_13.40.21.bin
-nl=Gewone vliegvelden met ook militair gebruik, zoals Trondheim, staan niet meer als militaire basis op de radar.
-en=Normal airports that the military also uses, such as Trondheim, are no longer shown as a military base.
-nb=Vanlige flyplasser som Forsvaret også bruker, som Trondheim, vises ikke lenger som militær base.
+version=v1_12_29_13.48.23
+size=3654544
+sha256=0b2aaca0f253678210b08cf2b3d1022d7836fe4d175d74986a3117dedef28fe5
+file=flyblikk-s3-5inch-v1_12_29_13.48.23.bin
+nl=De militaire vliegvelden in Noord- en West-Europa zijn nagekeken en bijgewerkt.
+en=The military airfields in Northern and Western Europe have been checked and updated.
+nb=De militære flyplassene i Nord- og Vest-Europa er kontrollert og oppdatert.
