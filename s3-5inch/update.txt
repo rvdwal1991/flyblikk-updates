@@ -1,10 +1,10 @@
-8666e79217957ca9b290afa4ecbdaf7a3517a5ecb399b335b0d292d9cfbb465090a8566da67bb35d85374012fcb583ea6b2859b974499e1327c1dfad3b358b04
+e8084a6373eea7eae083bd85f4d15bd1c3526167ff5110c4d5a1490162b7b9016c35db7b9dee0aa09a5c6cb8da18bb23a0f550feea39026de4b540d929cef605
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_10.22.36
-size=3635072
-sha256=131e3a01f899ac4c74ee4ecf75fec6f64764191358a28815548e1aad8a3e9506
-file=flyblikk-s3-5inch-v1_12_29_10.22.36.bin
-nl=Militaire bases hebben een ruitje. Bij het weer staat de kleurcode van de luchtmacht.
-en=Military bases have a diamond. The weather shows the air force colour code.
-nb=Militære baser har en rute. Været viser luftforsvarets fargekode.
+version=v1_12_29_10.40.44
+size=3644416
+sha256=b2b71ecce063065668b4b150630afaf18a35c524d5e7668563a235910f6c3b8c
+file=flyblikk-s3-5inch-v1_12_29_10.40.44.bin
+nl=Meer soorten vliegtuigen op de radar en vliegvelden als ruitje. Bij Instellingen zie je hoe druk Flyblikk het heeft.
+en=More kinds of aircraft on the radar, and airfields as diamonds. Settings shows how busy Flyblikk is.
+nb=Flere slags fly på radaren, og flyplasser som ruter. Innstillinger viser hvor travelt Flyblikk har det.
