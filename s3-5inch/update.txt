@@ -1,10 +1,10 @@
-10506ac56cccf0857b51858fa9e5339a53fe9ad686e51425ffc9452f42c38d79eb91725f44e54a4440f87241f597f3f67be57c8dac175f527afced3b47203500
+7f588358be80e82dd2efcaa5e0eaf36cad937992ce36a86bac5ccaabe4676cea41498e591ecd28cdff4f0f03367b1ba220deba665152d9f85f306cf07b31640c
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_13.32.20
-size=3654224
-sha256=9b3889c92bc6d401943f2fbd8cda163a6777d2722cdb78db9e1003fb47d2b089
-file=flyblikk-s3-5inch-v1_12_29_13.32.20.bin
-nl=Het balkje met processor en geheugen is nu donker en doorzichtig.
-en=The bar with processor and memory is now dark and see-through.
-nb=Feltet med prosessor og minne er nå mørkt og gjennomsiktig.
+version=v1_12_29_13.40.21
+size=3654496
+sha256=df2b5366f98aef1d6561b96dda715cfce1f988e1b6b85da3abc05b26e2fd3c42
+file=flyblikk-s3-5inch-v1_12_29_13.40.21.bin
+nl=Gewone vliegvelden met ook militair gebruik, zoals Trondheim, staan niet meer als militaire basis op de radar.
+en=Normal airports that the military also uses, such as Trondheim, are no longer shown as a military base.
+nb=Vanlige flyplasser som Forsvaret også bruker, som Trondheim, vises ikke lenger som militær base.
