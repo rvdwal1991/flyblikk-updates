@@ -1,10 +1,10 @@
-e6bb9ec11f77a8185b89a7faebe933756082f93a57af4e56755b05c756bbb2eda1bddd6c2c30a05a0051af0620c583ec94ad113c46f52d734817fb75f98c8000
+181ee7813dec25acf5032bdc648fa937988fb496c3dd6e670e8f8896a5ccd60fc082cf0168c6ba6b7922972bf933abab5b30c45e18c9b63becffa4b8c9844d02
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_12.13.10
-size=3650224
-sha256=09f215b97f348842c94ec33cd65f2c5fed98d24e9c6cdc31d353f84029db1d05
-file=flyblikk-s3-5inch-v1_12_29_12.13.10.bin
-nl=Bij een volgende update blijft er tekst op het scherm staan.
-en=During a next update, a line of text stays on the display.
-nb=Ved neste oppdatering blir det stående en tekst på skjermen.
+version=v1_12_29_12.21.25
+size=3652800
+sha256=b6210f82b4b13c07bb38316839ed652ef7550fda2ab5a696d39526f3b49b8dc5
+file=flyblikk-s3-5inch-v1_12_29_12.21.25.bin
+nl=Nieuw bij Instellingen: Pixel fixer, tegen de schaduw van een oud beeld op het scherm.
+en=New in Settings: Pixel fixer, against the shadow of an old picture on the display.
+nb=Nytt i Innstillinger: Pikselfikser, mot skyggen av et gammelt bilde på skjermen.
