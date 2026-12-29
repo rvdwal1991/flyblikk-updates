@@ -1,10 +1,10 @@
-c1a3ba5b8c7829707a5363c6dc7cd092902765930afd54905b8b615b1a2eda6a1c3152858c93cf129bf1175b3d6c7bc8d084932f85dd987b695c1ec2b13eb704
+8666e79217957ca9b290afa4ecbdaf7a3517a5ecb399b335b0d292d9cfbb465090a8566da67bb35d85374012fcb583ea6b2859b974499e1327c1dfad3b358b04
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_10.04.14
-size=3626784
-sha256=0f9ed98fde593bf214df30263951ef48a1cff9be2dc90237bd89c71a62f9454c
-file=flyblikk-s3-5inch-v1_12_29_10.04.14.bin
-nl=Historische vliegtuigen hebben een eigen kleur. Bij militaire vliegtuigen lees je waarvoor ze zijn gemaakt.
-en=Historic aircraft have their own colour. For military aircraft you can read what they were made for.
-nb=Historiske fly har sin egen farge. For militære fly kan du lese hva de er laget for.
+version=v1_12_29_10.22.36
+size=3635072
+sha256=131e3a01f899ac4c74ee4ecf75fec6f64764191358a28815548e1aad8a3e9506
+file=flyblikk-s3-5inch-v1_12_29_10.22.36.bin
+nl=Militaire bases hebben een ruitje. Bij het weer staat de kleurcode van de luchtmacht.
+en=Military bases have a diamond. The weather shows the air force colour code.
+nb=Militære baser har en rute. Været viser luftforsvarets fargekode.
