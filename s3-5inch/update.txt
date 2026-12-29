@@ -1,10 +1,10 @@
-29b307883f6a5cebde356042721505180cb7bd80bd1a9f47fa5a247ab295e0413e84934812561bedaab3160f420138d45802bc806072cbf263539221f5863901
+0883976f8d5aca358087b315c00cd0267c2b9b97647dc62572c984c7bc3cc6a79e8838af7399073cf608c282c4b846aada4d135e6a232f7e019c1507da997d06
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_20.57.30
-size=3616592
-sha256=944b06eaf48bfe2cdc3116e64be0b7e21f9f30e52eb53208ef8a1c7fb32c04f5
-file=flyblikk-s3-5inch-v1_12_28_20.57.30.bin
-nl=Na een hapering bij OpenSky haalt Flyblikk de vluchten binnen enkele seconden opnieuw op.
-en=After a hiccup at OpenSky, Flyblikk fetches the flights again within seconds.
-nb=Etter en feil hos OpenSky henter Flyblikk flyene på nytt i løpet av sekunder.
+version=v1_12_28_21.09.14
+size=3617616
+sha256=6edf08f55790dde47a07bd8d0375f62b6a34a680fb042ea50746f119e7cb0844
+file=flyblikk-s3-5inch-v1_12_28_21.09.14.bin
+nl=Flyblikk herstelt de verbinding met OpenSky sneller als de aanmelding is verlopen.
+en=Flyblikk restores the connection with OpenSky faster when the sign-in has expired.
+nb=Flyblikk gjenoppretter forbindelsen med OpenSky raskere når påloggingen er utløpt.
