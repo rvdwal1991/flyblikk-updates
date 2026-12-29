@@ -1,10 +1,10 @@
-6b2f67657ec2039f8c5a73df5b72ea85e20e83ff3c96ba2f3627a8275bbe3316b272bfed5ecdc0a02ff8eb81b8f359ddecb127bd82a9a53535648fb59ca8dd00
+10506ac56cccf0857b51858fa9e5339a53fe9ad686e51425ffc9452f42c38d79eb91725f44e54a4440f87241f597f3f67be57c8dac175f527afced3b47203500
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_13.01.13
-size=3654000
-sha256=5a72f9e12316fdd010144b4f042d73164596c969df289f0cbd5a23efc1f0f50e
-file=flyblikk-s3-5inch-v1_12_29_13.01.13.bin
-nl=Valt OpenSky uit, dan toont de radar nu ook bij druk luchtverkeer de vliegtuigen van de reservebron.
-en=If OpenSky fails, the radar now also shows the aircraft from the backup source when the sky is busy.
-nb=Hvis OpenSky faller ut, viser radaren nå også flyene fra reservekilden når det er mye flytrafikk.
+version=v1_12_29_13.32.20
+size=3654224
+sha256=9b3889c92bc6d401943f2fbd8cda163a6777d2722cdb78db9e1003fb47d2b089
+file=flyblikk-s3-5inch-v1_12_29_13.32.20.bin
+nl=Het balkje met processor en geheugen is nu donker en doorzichtig.
+en=The bar with processor and memory is now dark and see-through.
+nb=Feltet med prosessor og minne er nå mørkt og gjennomsiktig.
