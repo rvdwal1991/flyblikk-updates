@@ -1,10 +1,10 @@
-187190790e81a22bfc464161de1c9ce290f7187b04b099027064cddd082016a4234000d31c3a2555b2ff9b16e3b95e91ba054a37735a68b6f02f100e34e6cf0d
+5edcf10755582940e0c021797f5ee98a0aa0424246a64792be5573b2eac5b0117a0535f2cac5ab51cc1b76a0940c2fde99d142c390058cf03fe3e73204f75303
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_09.35.20
-size=3621632
-sha256=24b7fed1eaea42d772ce414ab269e0b4bc22c80edcb2feae1d4a86054415250e
-file=flyblikk-s3-5inch-v1_12_29_09.35.20.bin
-nl=Logo’s van maatschappijen op de webpagina. Flyblikk start vanzelf opnieuw als het vastloopt.
-en=Airline logos on the web page. Flyblikk restarts by itself if it gets stuck.
-nb=Logoer til flyselskaper på nettsiden. Flyblikk starter på nytt av seg selv hvis det henger seg opp.
+version=v1_12_29_09.49.51
+size=3623792
+sha256=e6c1d6d40b3019435ae6b0cde6d9a6a9c122516cec28ee69904ac8c3c360c277
+file=flyblikk-s3-5inch-v1_12_29_09.49.51.bin
+nl=Bij elk vliegtuig zie je nu hoe groot het is, wanneer het model voor het eerst vloog en hoeveel er zijn gebouwd.
+en=For each aircraft you now see how big it is, when the model first flew and how many were built.
+nb=For hvert fly ser du nå hvor stort det er, når modellen fløy første gang og hvor mange som er bygget.
