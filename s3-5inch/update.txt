@@ -1,10 +1,10 @@
-d296e7b72e9f37921ce292ebbfc64368c0c34e8e7e453528405a40a9d8598bf7bc34fbb8c0670a1a9f0211abc794b17b7198c54fe7063f6058f3aa0bd88cff05
+70fd271fd240ca02ddae983d66d351eb9263c301390f9faff7092024f6d97bde8c8ba864a0c26a1d90276f54f0dce6ed68e338c99786377854f8725a5d3d2f0b
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_09.17.00
-size=3620944
-sha256=af04022dfa4c98d27b3542f66b00df21a6b02aed7d5e5b8287f77b4e2d9368ec
-file=flyblikk-s3-5inch-v1_12_29_09.17.00.bin
-nl=Op de webpagina staat nu het logo van de maatschappij bij het gekozen vliegtuig.
-en=The web page now shows the logo of the airline with the selected aircraft.
-nb=Nettsiden viser nå logoen til flyselskapet sammen med det valgte flyet.
+version=v1_12_29_09.27.35
+size=3621168
+sha256=856598e6d81665c042caa589072f22ca37351435610ec0c3b40c5143d6119aa6
+file=flyblikk-s3-5inch-v1_12_29_09.27.35.bin
+nl=Logo’s van maatschappijen op de webpagina. Flyblikk start vanzelf opnieuw als het vastloopt.
+en=Airline logos on the web page. Flyblikk restarts by itself if it gets stuck.
+nb=Logoer til flyselskaper på nettsiden. Flyblikk starter på nytt av seg selv hvis det henger seg opp.
