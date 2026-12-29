@@ -1,10 +1,10 @@
-96fbbadc236bf9e98823789fda1497ce37c85cbe63486eb0a971660b4b3b325bd0832efbafc2a671aaadf5989d25fce9ea954eb289677430b8d75b2c15f0780d
+18a6e6586c62a288e08ac38bf504ef97dbbe42ee14a223bd1694fa0bfbe94937e2ff1c02cb36fc0c0aecbfeda3d0e6cdd2d90802f9f905d2676b0800a0d04c0b
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_11.47.05
-size=3648544
-sha256=4b7f210fe93fd1cc8ced320efeafeb95bc7d4403835c11968cfe2f73da64c14b
-file=flyblikk-s3-5inch-v1_12_29_11.47.05.bin
+version=v1_12_29_11.51.09
+size=3648576
+sha256=356c782c8bbf509cb56445667e011c56cf83dcc265d09e0cfc6aab39fadc27a0
+file=flyblikk-s3-5inch-v1_12_29_11.51.09.bin
 nl=Processor en geheugen staan linksboven op elk scherm, als je dat aanzet bij Instellingen.
 en=Processor and memory are at the top left of every screen, if you turn that on in Settings.
 nb=Prosessor og minne vises øverst til venstre på alle skjermbilder, hvis du slår det på i Innstillinger.
