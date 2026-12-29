@@ -1,10 +1,10 @@
-0883976f8d5aca358087b315c00cd0267c2b9b97647dc62572c984c7bc3cc6a79e8838af7399073cf608c282c4b846aada4d135e6a232f7e019c1507da997d06
+ef536d014b71a584953ed378e4b80e20c04671a682198b6dbd848867ab82491de311a7bfc583e773fe63385a73cb78767fbb54db8cdc8bd7d691f1edf4661000
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_28_21.09.14
-size=3617616
-sha256=6edf08f55790dde47a07bd8d0375f62b6a34a680fb042ea50746f119e7cb0844
-file=flyblikk-s3-5inch-v1_12_28_21.09.14.bin
-nl=Flyblikk herstelt de verbinding met OpenSky sneller als de aanmelding is verlopen.
-en=Flyblikk restores the connection with OpenSky faster when the sign-in has expired.
-nb=Flyblikk gjenoppretter forbindelsen med OpenSky raskere når påloggingen er utløpt.
+version=v1_12_29_09.09.38
+size=3620160
+sha256=f69cc93dee140e3e77c2f2177cced398900226a0773871553b31392ee7e8e3b0
+file=flyblikk-s3-5inch-v1_12_29_09.09.38.bin
+nl=De radar op de webpagina toont nu ook de kust, de grenzen en vlaggetjes, net als het scherm.
+en=The radar on the web page now also shows the coast, borders and flags, just like the display.
+nb=Radaren på nettsiden viser nå også kyst, grenser og flagg, akkurat som skjermen.
