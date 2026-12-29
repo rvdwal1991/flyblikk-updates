@@ -1,10 +1,10 @@
-5edcf10755582940e0c021797f5ee98a0aa0424246a64792be5573b2eac5b0117a0535f2cac5ab51cc1b76a0940c2fde99d142c390058cf03fe3e73204f75303
+c1a3ba5b8c7829707a5363c6dc7cd092902765930afd54905b8b615b1a2eda6a1c3152858c93cf129bf1175b3d6c7bc8d084932f85dd987b695c1ec2b13eb704
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_09.49.51
-size=3623792
-sha256=e6c1d6d40b3019435ae6b0cde6d9a6a9c122516cec28ee69904ac8c3c360c277
-file=flyblikk-s3-5inch-v1_12_29_09.49.51.bin
-nl=Bij elk vliegtuig zie je nu hoe groot het is, wanneer het model voor het eerst vloog en hoeveel er zijn gebouwd.
-en=For each aircraft you now see how big it is, when the model first flew and how many were built.
-nb=For hvert fly ser du nå hvor stort det er, når modellen fløy første gang og hvor mange som er bygget.
+version=v1_12_29_10.04.14
+size=3626784
+sha256=0f9ed98fde593bf214df30263951ef48a1cff9be2dc90237bd89c71a62f9454c
+file=flyblikk-s3-5inch-v1_12_29_10.04.14.bin
+nl=Historische vliegtuigen hebben een eigen kleur. Bij militaire vliegtuigen lees je waarvoor ze zijn gemaakt.
+en=Historic aircraft have their own colour. For military aircraft you can read what they were made for.
+nb=Historiske fly har sin egen farge. For militære fly kan du lese hva de er laget for.
