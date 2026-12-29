@@ -1,10 +1,10 @@
-cf20e8421e836ba68cf9e2ee9048fd71403335ca463ce73bb27b0c95a22566973f645103f2963c89fbdd3c7371e6df149169c5201ad53d80dff3c0ceaf070d07
+96fbbadc236bf9e98823789fda1497ce37c85cbe63486eb0a971660b4b3b325bd0832efbafc2a671aaadf5989d25fce9ea954eb289677430b8d75b2c15f0780d
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_10.54.21
-size=3648400
-sha256=f364e1f1f466b0e848deec7b71133ca09d9f3615c3398c703d73192283f5ba82
-file=flyblikk-s3-5inch-v1_12_29_10.54.21.bin
-nl=Tik op de webpagina een vliegtuig aan en je ziet waar het heeft gevlogen. Zonder roepnaam zie je de registratie.
-en=Tap an aircraft on the web page to see where it has flown. Without a callsign you see its registration.
-nb=Trykk på et fly på nettsiden for å se hvor det har fløyet. Uten kallesignal ser du registreringen.
+version=v1_12_29_11.47.05
+size=3648544
+sha256=4b7f210fe93fd1cc8ced320efeafeb95bc7d4403835c11968cfe2f73da64c14b
+file=flyblikk-s3-5inch-v1_12_29_11.47.05.bin
+nl=Processor en geheugen staan linksboven op elk scherm, als je dat aanzet bij Instellingen.
+en=Processor and memory are at the top left of every screen, if you turn that on in Settings.
+nb=Prosessor og minne vises øverst til venstre på alle skjermbilder, hvis du slår det på i Innstillinger.
