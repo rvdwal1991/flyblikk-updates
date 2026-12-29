@@ -1,10 +1,10 @@
-ef536d014b71a584953ed378e4b80e20c04671a682198b6dbd848867ab82491de311a7bfc583e773fe63385a73cb78767fbb54db8cdc8bd7d691f1edf4661000
+d296e7b72e9f37921ce292ebbfc64368c0c34e8e7e453528405a40a9d8598bf7bc34fbb8c0670a1a9f0211abc794b17b7198c54fe7063f6058f3aa0bd88cff05
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_09.09.38
-size=3620160
-sha256=f69cc93dee140e3e77c2f2177cced398900226a0773871553b31392ee7e8e3b0
-file=flyblikk-s3-5inch-v1_12_29_09.09.38.bin
-nl=De radar op de webpagina toont nu ook de kust, de grenzen en vlaggetjes, net als het scherm.
-en=The radar on the web page now also shows the coast, borders and flags, just like the display.
-nb=Radaren på nettsiden viser nå også kyst, grenser og flagg, akkurat som skjermen.
+version=v1_12_29_09.17.00
+size=3620944
+sha256=af04022dfa4c98d27b3542f66b00df21a6b02aed7d5e5b8287f77b4e2d9368ec
+file=flyblikk-s3-5inch-v1_12_29_09.17.00.bin
+nl=Op de webpagina staat nu het logo van de maatschappij bij het gekozen vliegtuig.
+en=The web page now shows the logo of the airline with the selected aircraft.
+nb=Nettsiden viser nå logoen til flyselskapet sammen med det valgte flyet.
