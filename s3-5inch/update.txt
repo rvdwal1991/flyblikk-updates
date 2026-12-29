@@ -1,10 +1,10 @@
-e8084a6373eea7eae083bd85f4d15bd1c3526167ff5110c4d5a1490162b7b9016c35db7b9dee0aa09a5c6cb8da18bb23a0f550feea39026de4b540d929cef605
+cf20e8421e836ba68cf9e2ee9048fd71403335ca463ce73bb27b0c95a22566973f645103f2963c89fbdd3c7371e6df149169c5201ad53d80dff3c0ceaf070d07
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_10.40.44
-size=3644416
-sha256=b2b71ecce063065668b4b150630afaf18a35c524d5e7668563a235910f6c3b8c
-file=flyblikk-s3-5inch-v1_12_29_10.40.44.bin
-nl=Meer soorten vliegtuigen op de radar en vliegvelden als ruitje. Bij Instellingen zie je hoe druk Flyblikk het heeft.
-en=More kinds of aircraft on the radar, and airfields as diamonds. Settings shows how busy Flyblikk is.
-nb=Flere slags fly på radaren, og flyplasser som ruter. Innstillinger viser hvor travelt Flyblikk har det.
+version=v1_12_29_10.54.21
+size=3648400
+sha256=f364e1f1f466b0e848deec7b71133ca09d9f3615c3398c703d73192283f5ba82
+file=flyblikk-s3-5inch-v1_12_29_10.54.21.bin
+nl=Tik op de webpagina een vliegtuig aan en je ziet waar het heeft gevlogen. Zonder roepnaam zie je de registratie.
+en=Tap an aircraft on the web page to see where it has flown. Without a callsign you see its registration.
+nb=Trykk på et fly på nettsiden for å se hvor det har fløyet. Uten kallesignal ser du registreringen.
