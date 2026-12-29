@@ -1,10 +1,10 @@
-18a6e6586c62a288e08ac38bf504ef97dbbe42ee14a223bd1694fa0bfbe94937e2ff1c02cb36fc0c0aecbfeda3d0e6cdd2d90802f9f905d2676b0800a0d04c0b
+e6bb9ec11f77a8185b89a7faebe933756082f93a57af4e56755b05c756bbb2eda1bddd6c2c30a05a0051af0620c583ec94ad113c46f52d734817fb75f98c8000
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_11.51.09
-size=3648576
-sha256=356c782c8bbf509cb56445667e011c56cf83dcc265d09e0cfc6aab39fadc27a0
-file=flyblikk-s3-5inch-v1_12_29_11.51.09.bin
-nl=Processor en geheugen staan linksboven op elk scherm, als je dat aanzet bij Instellingen.
-en=Processor and memory are at the top left of every screen, if you turn that on in Settings.
-nb=Prosessor og minne vises øverst til venstre på alle skjermbilder, hvis du slår det på i Innstillinger.
+version=v1_12_29_12.13.10
+size=3650224
+sha256=09f215b97f348842c94ec33cd65f2c5fed98d24e9c6cdc31d353f84029db1d05
+file=flyblikk-s3-5inch-v1_12_29_12.13.10.bin
+nl=Bij een volgende update blijft er tekst op het scherm staan.
+en=During a next update, a line of text stays on the display.
+nb=Ved neste oppdatering blir det stående en tekst på skjermen.
