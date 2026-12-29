@@ -1,10 +1,10 @@
-181ee7813dec25acf5032bdc648fa937988fb496c3dd6e670e8f8896a5ccd60fc082cf0168c6ba6b7922972bf933abab5b30c45e18c9b63becffa4b8c9844d02
+6b2f67657ec2039f8c5a73df5b72ea85e20e83ff3c96ba2f3627a8275bbe3316b272bfed5ecdc0a02ff8eb81b8f359ddecb127bd82a9a53535648fb59ca8dd00
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_12.21.25
-size=3652800
-sha256=b6210f82b4b13c07bb38316839ed652ef7550fda2ab5a696d39526f3b49b8dc5
-file=flyblikk-s3-5inch-v1_12_29_12.21.25.bin
-nl=Nieuw bij Instellingen: Pixel fixer, tegen de schaduw van een oud beeld op het scherm.
-en=New in Settings: Pixel fixer, against the shadow of an old picture on the display.
-nb=Nytt i Innstillinger: Pikselfikser, mot skyggen av et gammelt bilde på skjermen.
+version=v1_12_29_13.01.13
+size=3654000
+sha256=5a72f9e12316fdd010144b4f042d73164596c969df289f0cbd5a23efc1f0f50e
+file=flyblikk-s3-5inch-v1_12_29_13.01.13.bin
+nl=Valt OpenSky uit, dan toont de radar nu ook bij druk luchtverkeer de vliegtuigen van de reservebron.
+en=If OpenSky fails, the radar now also shows the aircraft from the backup source when the sky is busy.
+nb=Hvis OpenSky faller ut, viser radaren nå også flyene fra reservekilden når det er mye flytrafikk.
