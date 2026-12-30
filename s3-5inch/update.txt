@@ -1,10 +1,10 @@
-adf4ecacaca6c121a54d25085e777556be84b73598f5f4c36f1274d435ac512896d968bc1e7653bfc15bd5f3768614b5f70dc7d8448939fe8357e34686310901
+f1ef83cf2befc485290a50484e88ac6f2c3f00046f752b77061f273c66c955a1fcf3b0e4c1784a5200b89bbc028b737e6e8605b70b49ae9068506b0ac004ef02
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_30_11.13.52
-size=3660896
-sha256=d538d8ed2e0259bb2f337d9dce4bd63211acc7a623cc5ed8b22bc00062cc4120
-file=flyblikk-s3-5inch-v1_12_30_11.13.52.bin
-nl=Op de instellingenpagina kun je de blokken open- en dichtklappen.
-en=You can now open and close the blocks on the settings page.
-nb=Du kan nå åpne og lukke feltene på innstillingssiden.
+version=v1_12_30_11.26.23
+size=3661440
+sha256=3f9f330325667de510ce0bbe71b46474a3ce8eef2a44a4dc923e1148512c63d8
+file=flyblikk-s3-5inch-v1_12_30_11.26.23.bin
+nl=Vijf gekleurde balkjes laten zien hoe goed het wifibereik is.
+en=Five coloured bars show how good the Wi-Fi signal is.
+nb=Fem fargede streker viser hvor bra Wi-Fi-signalet er.
