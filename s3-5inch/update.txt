@@ -1,10 +1,10 @@
-60093bf8c0cdbce623b7653690f979821049cb2ec8c4e3bbd19d0affa3fd69e3a5334f6aaabe3df6bcbfa526760e0858a29a6d810c534aaed3f480383aee1d06
+73187a52eedc6eec736d9e28acc25fbe6d224dc7b63cdb4a2cdfbe7f4dad2eef1663f506f92ec75db73caab91d2e1613124f72f236d1bd975e688ce2c465390a
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_30_10.11.58
-size=3655984
-sha256=59ffb63d7d60668491b0b0e1a1e390c90b4195d53bdbf3915c7fa796e5e3cb47
-file=flyblikk-s3-5inch-v1_12_30_10.11.58.bin
-nl=Routes worden nu op twee plekken opgezocht. Je ziet minder vaak Route onbekend.
-en=Routes are now looked up in two places. You will see Route unknown less often.
-nb=Ruter slås nå opp to steder. Du ser sjeldnere Ukjent rute.
+version=v1_12_30_10.28.49
+size=3658928
+sha256=29ff7ad76e8053a8dc16c821524fc66585f997e0a355ade68c30ee37f8d00c41
+file=flyblikk-s3-5inch-v1_12_30_10.28.49.bin
+nl=Flyblikk is beter beveiligd. Fabrieksinstellingen wist nu echt alles.
+en=Flyblikk is better protected. Factory settings now erases everything.
+nb=Flyblikk er bedre beskyttet. Fabrikkinnstillinger sletter nå alt.
