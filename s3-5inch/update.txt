@@ -1,10 +1,10 @@
-e274454045fa062da063b273b0dc4950a14e4e5332de75fc2bbb9875238803c98aaa177cd175c19857254db874d1aa26eacc0c70c18073759bfe20272797c607
+56d7b8744b130895c2d6b8216f015f5653f3961cddaee1a9d5820ac6e52835abaa9d7ddea0753fe1947db6785f0e10194f69b53559baca14040ef4f21ff80e04
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_30_11.44.57
-size=3661344
-sha256=216c79774452c1d0886ce6a40385b3e80f4e4fbbd68a6fea98d7023ac2e319ed
-file=flyblikk-s3-5inch-v1_12_30_11.44.57.bin
-nl=Duidelijkere woorden op de webpagina en in de help.
-en=Clearer wording on the web page and in the help.
-nb=Tydeligere ord på nettsiden og i hjelpen.
+version=v1_12_30_11.57.49
+size=3661392
+sha256=eafb152c9a194855fcaff05ffcd4086b7f5afe4e1c971ca537b5046fa0f9adbe
+file=flyblikk-s3-5inch-v1_12_30_11.57.49.bin
+nl=Bij Zoekgebied staat nu precies waar je zoekopdracht naartoe gaat.
+en=The search area now says exactly where your search goes.
+nb=Under Søkeområde står det nå nøyaktig hvor søket ditt sendes.
