@@ -1,10 +1,10 @@
-6c05937efc093043eae61470d6b65b97f8c50fa766629c8a86e57f34d9ee3f306739cdad27cdb65e13ca748edc18de7af98abc14df6b9f19d0f0408e9165e70f
+60093bf8c0cdbce623b7653690f979821049cb2ec8c4e3bbd19d0affa3fd69e3a5334f6aaabe3df6bcbfa526760e0858a29a6d810c534aaed3f480383aee1d06
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_29_13.48.23
-size=3654544
-sha256=0b2aaca0f253678210b08cf2b3d1022d7836fe4d175d74986a3117dedef28fe5
-file=flyblikk-s3-5inch-v1_12_29_13.48.23.bin
-nl=De militaire vliegvelden in Noord- en West-Europa zijn nagekeken en bijgewerkt.
-en=The military airfields in Northern and Western Europe have been checked and updated.
-nb=De militære flyplassene i Nord- og Vest-Europa er kontrollert og oppdatert.
+version=v1_12_30_10.11.58
+size=3655984
+sha256=59ffb63d7d60668491b0b0e1a1e390c90b4195d53bdbf3915c7fa796e5e3cb47
+file=flyblikk-s3-5inch-v1_12_30_10.11.58.bin
+nl=Routes worden nu op twee plekken opgezocht. Je ziet minder vaak Route onbekend.
+en=Routes are now looked up in two places. You will see Route unknown less often.
+nb=Ruter slås nå opp to steder. Du ser sjeldnere Ukjent rute.
