@@ -1,10 +1,10 @@
-91a1726fcbf6f1f59aae044e891f274a1756cf2cbde3b6b08267b6172932dac2c4905ad2e135135fe7150cc1c8a640720224b690165cd7a98157769424f0a608
+2c1ab59555c8318fc5460b41e670543f5f14359276fa4f7431b80d22667fb93b5204ec83e2854eb1a68620a8bdb963588debaf51e6e40dbe79254b8a2c97fa00
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_30_10.53.25
-size=3659168
-sha256=0a7b3da3c497b2dfbd11401b3d901ac61b96f556da9c62620fac70ff14c1d45f
-file=flyblikk-s3-5inch-v1_12_30_10.53.25.bin
-nl=De help legt de installatie duidelijker uit.
-en=The help explains the setup more clearly.
-nb=Hjelpen forklarer oppsettet tydeligere.
+version=v1_12_30_11.05.37
+size=3660784
+sha256=d855150a1e7a1ce7223fec7649b0f987796722e0269be9a200b0a31d5c51393b
+file=flyblikk-s3-5inch-v1_12_30_11.05.37.bin
+nl=Flyblikk meldt nu op het scherm als OpenSky je sleutel weigert en als de reservebron wordt gebruikt.
+en=The display now tells you when OpenSky refuses your key and when the backup source is in use.
+nb=Skjermen viser nå når OpenSky avviser nøkkelen og når reservekilden er i bruk.
