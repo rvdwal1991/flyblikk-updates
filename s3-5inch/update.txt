@@ -1,10 +1,10 @@
-2c1ab59555c8318fc5460b41e670543f5f14359276fa4f7431b80d22667fb93b5204ec83e2854eb1a68620a8bdb963588debaf51e6e40dbe79254b8a2c97fa00
+adf4ecacaca6c121a54d25085e777556be84b73598f5f4c36f1274d435ac512896d968bc1e7653bfc15bd5f3768614b5f70dc7d8448939fe8357e34686310901
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_30_11.05.37
-size=3660784
-sha256=d855150a1e7a1ce7223fec7649b0f987796722e0269be9a200b0a31d5c51393b
-file=flyblikk-s3-5inch-v1_12_30_11.05.37.bin
-nl=Flyblikk meldt nu op het scherm als OpenSky je sleutel weigert en als de reservebron wordt gebruikt.
-en=The display now tells you when OpenSky refuses your key and when the backup source is in use.
-nb=Skjermen viser nå når OpenSky avviser nøkkelen og når reservekilden er i bruk.
+version=v1_12_30_11.13.52
+size=3660896
+sha256=d538d8ed2e0259bb2f337d9dce4bd63211acc7a623cc5ed8b22bc00062cc4120
+file=flyblikk-s3-5inch-v1_12_30_11.13.52.bin
+nl=Op de instellingenpagina kun je de blokken open- en dichtklappen.
+en=You can now open and close the blocks on the settings page.
+nb=Du kan nå åpne og lukke feltene på innstillingssiden.
