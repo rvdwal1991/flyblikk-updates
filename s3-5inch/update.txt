@@ -1,10 +1,10 @@
-f1ef83cf2befc485290a50484e88ac6f2c3f00046f752b77061f273c66c955a1fcf3b0e4c1784a5200b89bbc028b737e6e8605b70b49ae9068506b0ac004ef02
+a18d5acaa4c973e7af7ffe1234f315872ac230345ccca139958a22aa08da1e61a7cd215eeb1b64fbfb40acc6c762a17016b83a60a2916a16141f2bdca3239001
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_30_11.26.23
-size=3661440
-sha256=3f9f330325667de510ce0bbe71b46474a3ce8eef2a44a4dc923e1148512c63d8
-file=flyblikk-s3-5inch-v1_12_30_11.26.23.bin
-nl=Vijf gekleurde balkjes laten zien hoe goed het wifibereik is.
-en=Five coloured bars show how good the Wi-Fi signal is.
-nb=Fem fargede streker viser hvor bra Wi-Fi-signalet er.
+version=v1_12_30_11.34.08
+size=3661344
+sha256=1f25a06c4bd6574ffc59473cff56eaf23db6a2628780759741be653424875a1d
+file=flyblikk-s3-5inch-v1_12_30_11.34.08.bin
+nl=De balkjes voor het wifibereik staan nu ook rechtsboven op de webpagina.
+en=The bars for the Wi-Fi signal are now also at the top right of the web page.
+nb=Strekene for Wi-Fi-signalet vises nå også øverst til høyre på nettsiden.
