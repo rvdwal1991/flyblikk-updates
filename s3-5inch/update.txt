@@ -1,10 +1,10 @@
-56d7b8744b130895c2d6b8216f015f5653f3961cddaee1a9d5820ac6e52835abaa9d7ddea0753fe1947db6785f0e10194f69b53559baca14040ef4f21ff80e04
+25e680a0e41a1c43f0a69e5658a021bfd019a4eab6a12eda529ae8addc65a7973fbc561f7ba864c3d5850839094a85b03c62f0e11cc0c32068de9dc9aba0b401
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_30_11.57.49
-size=3661392
-sha256=eafb152c9a194855fcaff05ffcd4086b7f5afe4e1c971ca537b5046fa0f9adbe
-file=flyblikk-s3-5inch-v1_12_30_11.57.49.bin
-nl=Bij Zoekgebied staat nu precies waar je zoekopdracht naartoe gaat.
-en=The search area now says exactly where your search goes.
-nb=Under Søkeområde står det nå nøyaktig hvor søket ditt sendes.
+version=v1_12_30_12.22.13
+size=3668944
+sha256=3e5aa1cf56d73bc6d5488e7b13c0a85136c21d9241c12f9ca52b1e2d8a266ee2
+file=flyblikk-s3-5inch-v1_12_30_12.22.13.bin
+nl=Water is lichter dan land op de radar. Op het scherm staan nu meer instellingen, onder Volgende.
+en=Water is lighter than land on the radar. The display now has more settings, under Next.
+nb=Vann er lysere enn land på radaren. Skjermen har nå flere innstillinger, under Neste.
