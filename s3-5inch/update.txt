@@ -1,10 +1,10 @@
-a18d5acaa4c973e7af7ffe1234f315872ac230345ccca139958a22aa08da1e61a7cd215eeb1b64fbfb40acc6c762a17016b83a60a2916a16141f2bdca3239001
+e274454045fa062da063b273b0dc4950a14e4e5332de75fc2bbb9875238803c98aaa177cd175c19857254db874d1aa26eacc0c70c18073759bfe20272797c607
 flyblikk-update 1
 board=s3-5inch
-version=v1_12_30_11.34.08
+version=v1_12_30_11.44.57
 size=3661344
-sha256=1f25a06c4bd6574ffc59473cff56eaf23db6a2628780759741be653424875a1d
-file=flyblikk-s3-5inch-v1_12_30_11.34.08.bin
-nl=De balkjes voor het wifibereik staan nu ook rechtsboven op de webpagina.
-en=The bars for the Wi-Fi signal are now also at the top right of the web page.
-nb=Strekene for Wi-Fi-signalet vises nå også øverst til høyre på nettsiden.
+sha256=216c79774452c1d0886ce6a40385b3e80f4e4fbbd68a6fea98d7023ac2e319ed
+file=flyblikk-s3-5inch-v1_12_30_11.44.57.bin
+nl=Duidelijkere woorden op de webpagina en in de help.
+en=Clearer wording on the web page and in the help.
+nb=Tydeligere ord på nettsiden og i hjelpen.
